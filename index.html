@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReadyOne LLC - Federal Market Entry & AI Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        /* Color Palette based on R1 Logo */
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #FFFFFF;
+        }
+        h1, h2, h3, .font-montserrat {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .bg-dark-blue { background-color: #1A237E; } /* Primary brand blue (Deep Navy) */
+        .text-dark-blue { color: #1A237E; }
+        .bg-yellow-brand { background-color: #FFC107; } /* Primary brand yellow (Accent) */
+        .text-yellow-brand { color: #FFC107; }
+        .bg-accent-blue { background-color: #3949AB; } /* Lighter blue for contrast */
+        .text-accent-blue { color: #3949AB; }
+        .bg-footer { background-color: #111827; } /* Darker footer */
+        .btn-primary {
+            background-color: #FFC107;
+            color: #1A237E;
+            padding: 12px 28px;
+            border-radius: 9999px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #FFA000;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            color: #FFC107;
+            border: 2px solid #FFC107;
+            padding: 10px 24px;
+            border-radius: 9999px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #FFC107;
+            color: #1A237E;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        .section-padding { padding: 80px 0; }
+        .feature-card {
+            background-color: #2C3E50;
+            border-radius: 10px;
+            padding: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-dark-blue text-white">
+
+    <!-- Header & Hero Section -->
+    <header class="bg-dark-blue py-6">
+        <div class="container mx-auto flex justify-between items-center px-6">
+            <div class="flex items-center">
+                <!-- R1 LOGO Placeholder (The actual PNG data is too long, using a visual representation based on the file) -->
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 rounded-full bg-red-600 border-2 border-yellow-brand flex items-center justify-center font-bold text-lg font-montserrat">
+                        <svg class="w-6 h-6 text-yellow-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <span class="text-2xl font-extrabold font-montserrat text-white">ReadyOne</span>
+                    <span class="text-2xl font-extrabold font-montserrat text-yellow-brand">LLC</span>
+                </div>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#mission" class="hover:text-yellow-brand transition duration-200 font-semibold">Mission</a>
+                <a href="#consulting" class="hover:text-yellow-brand transition duration-200 font-semibold">Consulting</a>
+                <a href="#solutions" class="hover:text-yellow-brand transition duration-200 font-semibold">AI Agents</a>
+                <a href="#contact" class="hover:text-yellow-brand transition duration-200 font-semibold">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="section-padding pt-24 pb-32 text-center bg-dark-blue border-b-4 border-yellow-brand">
+            <div class="container mx-auto px-6">
+                <p class="text-yellow-brand text-xl font-semibold mb-4 font-montserrat uppercase">Veteran-Led. Mission-Ready.</p>
+                <h1 class="text-5xl md:text-6xl font-extrabold font-montserrat leading-tight mb-6">
+                    We Guide Technology Companies to <br><span class="text-yellow-brand">Federal Market Success.</span>
+                </h1>
+                <p class="text-xl md:text-2xl max-w-3xl mx-auto mb-10 text-gray-300">
+                    ReadyOne provides the strategic foundation and executive horsepower required for emerging tech firms to navigate the complexities of SAM.gov and win high-impact government contracts.
+                </p>
+                <!-- Executive Metric Integration -->
+                <p class="text-lg font-semibold max-w-3xl mx-auto mb-12 text-accent-blue border-t border-b border-accent-blue py-3">
+                    Our leadership has secured over **$1 Billion** in contract value, bringing proven agility and expertise to your federal market strategy.
+                </p>
+                <a href="#consulting" class="btn-primary inline-block text-lg mr-4">Start Your Strategy</a>
+                <a href="#contact" class="btn-secondary inline-block text-lg">Speak to an Expert</a>
+            </div>
+        </section>
+
+        <!-- CONSULTING SERVICES (Primary Focus) -->
+        <section id="consulting" class="section-padding bg-accent-blue">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold font-montserrat text-center mb-12 text-white">Federal Market Entry & Strategic Consulting</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="feature-card bg-dark-blue">
+                        <h3 class="text-2xl font-bold font-montserrat mb-3 text-yellow-brand">1. Federal Market Strategy</h3>
+                        <p class="text-gray-300">We define your optimal NAICS codes, identify key target agencies (DoD, VA, DHS), and craft a phased roadmap to secure your first prime or subcontracts.</p>
+                    </div>
+                    <div class="feature-card bg-dark-blue">
+                        <h3 class="text-2xl font-bold font-montserrat mb-3 text-yellow-brand">2. Compliance & Certifications</h3>
+                        <p class="text-gray-300">We guide you through the mandatory SAM.gov registration, UEI acquisition, CAGE Code assignment, and crucial SDVOSB/VOSB certification processes.</p>
+                    </div>
+                    <div class="feature-card bg-dark-blue">
+                        <h3 class="text-2xl font-bold font-montserrat mb-3 text-yellow-brand">3. Capabilities Alignment</h3>
+                        <p class="text-gray-300">Translating commercial technology (AI, IoT, Cloud) into mission-specific, federal-compliant language for impactful Capability Statements and RFIs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI AGENT SOLUTIONS (Product Focus) -->
+        <section id="solutions" class="section-padding bg-dark-blue">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-bold font-montserrat text-center mb-12 text-white">Intelligent Automation for Federal Missions (AI Agents)</h2>
+                <p class="text-lg max-w-3xl mx-auto text-center mb-10 text-gray-300">
+                    Beyond advisory services, ReadyOne develops custom, self-executing AI Agents to solve specific, high-cost federal challenges in areas like resource allocation, security, and predictive maintenance.
+                </p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="feature-card bg-accent-blue">
+                        <h3 class="text-2xl font-bold font-montserrat mb-3 text-yellow-brand">Custom Agent Development</h3>
+                        <ul class="list-disc list-inside text-gray-200 space-y-2 ml-4">
+                            <li>Design and deploy specialized AI tools (e.g., Wildfire Risk Agent for DOI).</li>
+                            <li>Focus on measurable ROI and mission optimization.</li>
+                            <li>Integration with existing legacy systems and databases.</li>
+                        </ul>
+                    </div>
+                    <div class="feature-card bg-accent-blue">
+                        <h3 class="text-2xl font-bold font-montserrat mb-3 text-yellow-brand">Data Integration & IoT Backbone</h3>
+                        <ul class="list-disc list-inside text-gray-200 space-y-2 ml-4">
+                            <li>Establish secure data pipelines for agent training and execution.</li>
+                            <li>Leverage IoT sensor data for real-time decision-making.</li>
+                            <li>Cloud-agnostic solutions (AWS, Azure, private cloud).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION (CTA) -->
+        <section class="section-padding bg-yellow-brand text-dark-blue text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-4xl font-extrabold font-montserrat mb-4">Ready to Secure Your First Federal Contract?</h2>
+                <p class="text-xl mb-8 font-semibold">Your technology is ready. We make sure your strategy is too.</p>
+                <a href="#contact" class="btn-primary bg-dark-blue text-yellow-brand hover:bg-gray-700 hover:text-white inline-block text-xl">Book a Strategy Session</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="bg-footer py-12">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <div class="grid md:grid-cols-3 gap-8 mb-8 border-b border-gray-700 pb-8">
+                <div>
+                    <h4 class="text-xl font-bold font-montserrat text-yellow-brand mb-3">Contact</h4>
+                    <p>Scott Ford, CEO</p>
+                    <!-- Updated Email Contact -->
+                    <p>Email: <a href="mailto:scott@readyonetech.com" class="text-white hover:text-yellow-brand">scott@readyonetech.com</a></p>
+                    <p>Phone: (913) 219-3329</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold font-montserrat text-yellow-brand mb-3">Focus</h4>
+                    <p>GovCon Strategy</p>
+                    <p>AI Agent Development</p>
+                    <p>Mission Support</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-bold font-montserrat text-yellow-brand mb-3">Compliance & Status</h4>
+                    <p>ReadyOne LLC (Kansas)</p>
+                    <p>SAM.gov Registered (In Process)</p>
+                    <p>SDVOSB Status (Target)</p>
+                </div>
+            </div>
+            <p class="text-sm">&copy; 2025 ReadyOne LLC. All Rights Reserved. | Veteran-Owned Business.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
